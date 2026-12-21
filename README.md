@@ -1,32 +1,58 @@
-## Hi, 👋 I'm Flasney!
+# Flasney Medeiros
 
-I'm a passionate software development student from Brazil.
+**Desenvolvedor Back-end Java** · Spring Boot, PostgreSQL, Kafka e Docker
 
-- 👨‍💻 Software Engineering student passionate about Backend Development.
+Trabalhei mais de 4 anos em telecomunicações, coordenando equipes técnicas, e hoje curso Engenharia de Software. Boa parte dos meus projetos nasceu de problemas dessa área.
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
+[LinkedIn](https://www.linkedin.com/in/flasney-medeiros/) · [Demo do GeoFiber](https://geofiber.netlify.app)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Neyzim&theme=dark)
+## Projetos
 
-## 💼 Portfolio:
-- [Helios observability](https://github.com/Neyzim/helios-observability)
-- [Technician Companion](https://github.com/Neyzim/TechnicianCompanion)
-- [Agenda com Django](https://github.com/Neyzim/Agenda_com-Django)
+### GeoFiber
 
+[![Mapa do GeoFiber com a lista de clientes que ficam sem sinal se uma caixa parar](https://raw.githubusercontent.com/Neyzim/GeoFiber/main/docs/imagens/impacto.jpg)](https://geofiber.netlify.app)
 
-## ⚙️ Skills:
+Documenta redes de fibra óptica em um mapa e mostra quais clientes ficam sem sinal quando um cabo ou uma caixa para.
 
-<h3>Programming Languages:</h3>
+- Consulta de impacto reduzida de **48 s para cerca de 0,5 s** (de 17.897 para 21 consultas SQL), em uma rede de teste com 2.048 clientes.
+- Dados de cada provedor isolados em duas camadas: filtro do Hibernate e Row Level Security do PostgreSQL.
+- Mais de 380 testes na API, com PostgreSQL real via Testcontainers.
 
-[![Programming Languages](https://skillicons.dev/icons?i=java,python&theme=light)](https://skillicons.dev)
+`Java` `Spring Boot` `PostgreSQL/PostGIS` `Docker` `Angular`
 
-<h3>Tools & Frameworks</h3>
+[Back-end](https://github.com/Neyzim/GeoFiber-Backend) · [Front-end](https://github.com/Neyzim/GeoFiber) · [Demo](https://geofiber.netlify.app) (clique em "Experimentar sem cadastro"; o primeiro acesso pode levar 1 a 2 minutos)
 
-[![Tools & Frameworks](https://skillicons.dev/icons?i=spring,mysql,sqlite,django,git,github&theme=light)](https://skillicons.dev)
+### Helios
 
-## 📞 Contact-me:
+Monitora a disponibilidade de serviços, gera alertas e publica eventos no Kafka. Um segundo serviço consome esses eventos e abre ordens de serviço automaticamente.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flasney-medeiros-3a2785362/)
+`Java` `Spring Boot` `Kafka` `PostgreSQL` `Prometheus` `Grafana` `Docker`
 
+[Observability](https://github.com/Neyzim/helios-observability) · [Work Order](https://github.com/Neyzim/helios-workOrder)
 
+### Agendador de tarefas
 
+Microsserviços que agendam tarefas e avisam por e-mail. O BFF chama os serviços via OpenFeign e envia os avisos pelo RabbitMQ; o status do envio volta pelo Kafka.
+
+`Java` `Spring Boot` `RabbitMQ` `Kafka` `MongoDB` `PostgreSQL` `JWT`
+
+[BFF](https://github.com/Neyzim/bff-scheduler) · [Usuários](https://github.com/Neyzim/user) · [Tarefas](https://github.com/Neyzim/task-manager) · [Notificações](https://github.com/Neyzim/notification)
+
+### Technician Companion
+
+API que padroniza relatórios de atendimento em campo, com autenticação JWT e controle de acesso por perfil.
+
+`Java` `Spring Boot` `Spring Security` `MySQL` `Docker`
+
+[Repositório](https://github.com/Neyzim/TechnicianCompanion)
+
+## Tecnologias
+
+| | |
+|---|---|
+| **Back-end** | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate |
+| **Dados** | PostgreSQL, PostGIS, MySQL, MongoDB, Flyway |
+| **Mensageria** | Kafka, RabbitMQ |
+| **Testes** | JUnit, Mockito, Testcontainers |
+| **Ferramentas** | Docker, Git, Swagger/OpenAPI, Prometheus, Grafana |
+| **Front-end** | Angular, TypeScript |
